@@ -49,6 +49,7 @@
   <img src="https://img.shields.io/badge/Unity-111111?style=for-the-badge&logo=unity&logoColor=white" />
 </p>
 
+
 <div align="center">
 
 ### Connect With Me
@@ -68,8 +69,15 @@
 <a href="https://www.facebook.com/riski.a.channel.3">
   <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
 </a>
+<a href="https://kitatuliskan.blogspot.com/">
+  <img src="https://img.shields.io/badge/Blogger-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blogger" />
+</a>
+<a href="https://id.quora.com/profile/Anggara-Lionheart">
+  <img src="https://img.shields.io/badge/Quora-B92B27?style=for-the-badge&logo=quora&logoColor=white" alt="Quora" />
+</a>
 
 </div>
+
 
 <br/>
 
