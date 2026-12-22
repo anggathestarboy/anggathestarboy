@@ -51,6 +51,7 @@
 
 
 
+
 <div align="center">
 
 ### Connect With Me
@@ -76,11 +77,14 @@
 <a href="https://id.quora.com/profile/Anggara-Lionheart">
   <img src="https://img.shields.io/badge/Quora-B92B27?style=for-the-badge&logo=quora&logoColor=white" alt="Quora" />
 </a>
-<a href="https://www.threads.com/@rizzz_anggara">
+<a href="https://www.threads.com/@anggaralionheart">
   <img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads" />
 </a>
 <a href="https://stackoverflow.com/users/32792153/its-anggara">
   <img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" />
+</a>
+<a href="https://t.me/ItsAnggara">
+  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
 </a>
 
 </div>
